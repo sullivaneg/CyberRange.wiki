@@ -11,6 +11,7 @@ In this space I usually provide a summary overview of what I am documenting. For
 
 ***
 ## Main Idea: I.e "Making a high availability domain controller"
+Overview of this step. 
 ### Section 1/Task 1/Deliverable 1: i.e "Configuring DC1"
 > 1. Ordered
 > 2. List
@@ -31,8 +32,9 @@ In this space I usually provide a summary overview of what I am documenting. For
 
 
 ***
-## Main Idea #2: I.e "Making a high availability domain controller"
-### Section 1/Task 1/Deliverable 1: i.e "Configuring DC1"
+## Main Idea #2
+Overview of this step
+### Section 1/Task 1/Deliverable 1
 
 ***
 # Troubleshooting
