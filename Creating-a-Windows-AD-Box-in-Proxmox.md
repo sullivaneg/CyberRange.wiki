@@ -56,7 +56,10 @@ In this section of the lab we will be creating and setting the specifications of
 ### Step 9: Confirm Settings
 ![image](https://github.com/user-attachments/assets/bd63d6a3-a7e3-4548-8cc9-abf319088803)
 
-### Step
+### Step 10: Normal Windows Installation
+> 1. Select Country, Time, etc. 
+> 2. Click "Install Now" to begin Installation.     
+    
 
 ***
 ## Main Idea #2
