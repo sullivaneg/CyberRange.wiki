@@ -10,7 +10,7 @@ In this section of the lab we will be creating and setting the specifications of
 > 2. Set VM name: "Sullivan-WindowsAD". 
 > 3. Set VM-ID.      
   
-![image](https://github.com/user-attachments/assets/ea6aa5a4-cda5-4764-995e-315ee48e6ecf)
+> ![image](https://github.com/user-attachments/assets/ea6aa5a4-cda5-4764-995e-315ee48e6ecf)
 
 
 ### Step 2: OS Section Setup
