@@ -20,6 +20,11 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > 
 > ![image](https://github.com/user-attachments/assets/99893d03-aaf7-4eaa-ad26-98dec03e84d1)
 
+### Step 3: System Section Setup
+> 1. Leave everything as default but make sure the SCSI controller is "VirtIO SCSI single".
+> 
+> ![image](https://github.com/user-attachments/assets/d9024012-a609-4528-b113-dd21e028ae50)
+
 
 ### Step
 > 1. Ordered
