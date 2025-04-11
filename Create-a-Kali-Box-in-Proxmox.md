@@ -83,15 +83,16 @@ In This section we will be setting up and configuring the Kali Box. Navigate to 
 
 ## Testing Network Connectivity
 ### Step 1: Testing In Network Connectivity
-> 1. In the terminal, ping -n 1 the default gateway to check network connectivity
+> 1. In the terminal, ping -c 1 the default gateway to check network connectivity
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/35294a4f-018f-49a6-8a41-b6c495bb2149)
+
 ### Step 2: Testing out-of-network Connectivity
-> 1. In the terminal, ping -n 1 google.com to check out of network connectivity (I set my default DNS to start with at 8.8.8.8 so I should be able to ping by name)
+> 1. In the terminal, ping -c 1 google.com to check out of network connectivity (I set my default DNS to start with at 8.8.8.8 so I should be able to ping by name)
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/fa93ef63-acdc-441f-889d-0759e4a087e4)
 
 ***
 
 # Conclusion
-What I learned
+In this lab I learned how to set up a Kali Box in Proxmox. This was an interesting lab because I've created Kali VMs in both VMWare and Parallels on my laptop, but now I've got a third virtualization software under my belt. This again will be helpful to know for future classes.
