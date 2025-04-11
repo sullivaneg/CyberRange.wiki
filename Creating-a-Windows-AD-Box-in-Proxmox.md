@@ -53,7 +53,8 @@ In this section of the lab we will be creating and setting the specifications of
     
 ![image](https://github.com/user-attachments/assets/87122c14-b38a-4c21-b2f0-89689353e1d5)
 
-### Step
+### Step 9: Confirm Settings
+
 ### Step
 
 ***
