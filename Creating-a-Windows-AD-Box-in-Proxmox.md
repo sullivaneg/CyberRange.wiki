@@ -66,6 +66,7 @@ In this section of the lab we will be creating and setting the specifications of
 > 1. On the page titled "Where do you want to install Windows" select "Load driver"
 > 2. Click Browse in the dialog box
 > 3. Drop down the CD Drive (D:).   
+![image](https://github.com/user-attachments/assets/a33c46d1-0d38-4a8f-97ee-de30ef7cc3e8)
 
 ***
 ## Main Idea #2
