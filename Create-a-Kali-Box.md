@@ -54,24 +54,40 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > ![image](https://github.com/user-attachments/assets/899bc329-9508-4145-bab6-1b412b1865fe)
 
 
-### Step
-> 1.
-
-### Step
-> 1.
-
-### Step
-> 1.
-
+### Step 8: Confirm and Start VM
 
 ***
-## Main Idea #2
-Overview of this step
-### Section 1/Task 1/Deliverable 1
+## Box Setup
+In This section we will be setting up and configuring the Kali Box. Navigate to the "Pool view" on Proxmox to see all the intern Kali Boxes. 
+### Step 1: Configure Options
+> 1. Select graphical interface (Something happened during boot and I didn't get a graphic interface option, the rest of my configuration will be command line based.
+> 2. Select English as the language
+> 3. Select United States as the Location
+> 4. Set Keyboard type as American English
 
-***
-# Troubleshooting
-Problems I've had, how I fixed them, how to avoid them, etc.
+### Step 2: Configure Network
+> 1. Select "Configure the Network Manually"
+> 2. Input IP address
+> 3. Input Default Gateway address
+> 4. Input DNS server addresses (I used 8.8.8.8 as a default for now). 
+> 5. Enter Hostname: Kali1-Sullivan
+> 6. Skip Domain Name
+> 7. Create User: Username: Emma-Reg
+> 8. Select Time Zone 
+
+### Step 3: Partitioning the Disk
+> 1. I selected guided partitioning
+> 2. I selected the only disk option for partitioning
+> 3. I used the recommended scheme: All files in one partition
+> 4. Confirm and finish
+
+### Step 4: Testing Network Connectivity
+> 1. In the terminal, ping -n 1 the default gateway to check network connectivity
+> 
+> 
+> 2. In the terminal, ping -n 1 google.com to check out of network connectivity (I set my default DNS to start with at 8.8.8.8 so I should be able to ping by name)
+> 
+> 
 
 ***
 
