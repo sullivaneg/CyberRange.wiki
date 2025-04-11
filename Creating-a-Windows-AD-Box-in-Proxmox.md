@@ -107,7 +107,24 @@ Our VM is started and virtIO is installed. Now we want to configure our network 
 > 5. Input your IP and your default gateway
 > 
 > ![image](https://github.com/user-attachments/assets/06d38690-337e-40a5-8954-f32d89ca153d)
-
+### Step 2: Check if we can ping the gateway'
+> 1. Search bar -> cmd -> enter
+> 2. ping -n 1 <Default Gateway IP>
+> 
+> ![image](https://github.com/user-attachments/assets/7ef131df-1af8-4a1d-a151-4be28f08711d)
+### Step 3: See if we have connectivity outside of the network
+> 1. For this part I set the default DNS to 8.8.8.8 (google). If in the future we will use the AD box as a DNS server, or another server as a DNS server the IP would be changed to that of the server.
+> 2. ping -n 1 google.com
+> 
+> ![image](https://github.com/user-attachments/assets/2ad2315a-d566-4c75-8033-ac633735416e)
+> 
+> This means that we have connectivity inside and outside of our network. 
+### Step 4: Change computer name
+For ease of use if we set up DNS later, I'm going to change my computer hostname from the default to Sullivan-WindowsAD
+> 1. In settings type in "Computer name"
+> 2. Click on the "View PC name" option
+> 3. Scroll down and click the "Rename this PC" option
+> 4. Type in new computer name and restart computer.
 
 # Conclusion
 In this lab I learned how to create a Windows VM in Proxmox. It was fairly straightforward given that most of the bridges and ISOs were already uploaded or created. This lab is important not only to my work as an intern but for the rest of my education given that after two years of working with VMWare, the school is making the switch to Proxmox. This lab will come in handy for future labs. 
