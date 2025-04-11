@@ -25,6 +25,7 @@ In this section of the lab we will be creating and setting the specifications of
 ### Step 4: System Section Setup
 > 1. Leave everything as default but make sure the SCSI controller is "VirtIO SCSI single".
     
+![image](https://github.com/user-attachments/assets/a3aaf8ef-ba7a-4104-8a95-18431720dcf8)
 
 ### Step
 ### Step
