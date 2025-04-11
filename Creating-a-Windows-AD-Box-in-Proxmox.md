@@ -66,10 +66,12 @@ In this section of the lab we will be creating and setting the specifications of
 > 2. Click Browse in the dialog box
 > 3. Drop down the CD Drive (D:).   
 > 
-> ![image](https://github.com/user-attachments/assets/a33c46d1-0d38-4a8f-97ee-de30ef7cc3e8)
+> ![image](https://github.com/user-attachments/assets/a33c46d1-0d38-4a8f-97ee-de30ef7cc3e8)    
+
 > 4. Drop down vioscsi and drop down 2k19    
 > 
-> ![image](https://github.com/user-attachments/assets/3e6ab737-1efc-43a3-97eb-faab128c00a3)
+> ![image](https://github.com/user-attachments/assets/3e6ab737-1efc-43a3-97eb-faab128c00a3)    
+
 > 5. Select amd64 and click next    
 > 
 > ![image](https://github.com/user-attachments/assets/acd15cf7-9e28-4ce0-9ffe-fa4892148fc1)
