@@ -31,7 +31,7 @@ In this section of the lab we will be creating and setting the specifications of
 > 1. Set storage to SYN-CR-MAIN
 > 2. Disk Size: 50 GiB
     
-![image](https://github.com/user-attachments/assets/f16b0d83-ddaa-4ea6-ba97-5b223c6b6690)
+![image](https://github.com/user-attachments/assets/cf08024b-0dbb-40be-b42d-17ca6c69b82b)
 
 ### Step 6: CPU Section Setup
 > 1. We want to make sure we have an appropriate amount of sockets and cores. We are going to change the number of sockets to 2.
