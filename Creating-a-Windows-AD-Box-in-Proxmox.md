@@ -83,7 +83,11 @@ In this section of the lab we will be creating and setting the specifications of
 ## VirtIO Driver Setup
 We have now finished the general installation process and the VM is powered up, Windows is installed, and an Administrator password is set. Now we have to install the VirtIO driver directly onto the VM.
 
-### Step 1: 
+### Step 1: Open VirtIO Drive
+> 1. Go to File Explorer within the VM
+> 2. Select the "virtio-win" drive
+> 
+> 
 
 ### Step
 ### Step
