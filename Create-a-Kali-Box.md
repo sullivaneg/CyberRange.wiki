@@ -47,8 +47,11 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > ![image](https://github.com/user-attachments/assets/be853910-f26a-4f08-ba3c-976ea993c734)
 
 
-### Step
-> 1.
+### Step 7: Network Section Setup
+> 1. Set bridge to "vmbr4" since that is the intern bridge
+> 2. Make sure Model is "VirtIO (paravirtualized)"
+> 
+> 
 
 ### Step
 > 1.
