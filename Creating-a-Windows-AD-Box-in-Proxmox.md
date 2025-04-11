@@ -88,6 +88,10 @@ We have now finished the general installation process and the VM is powered up, 
 > 2. Select the "virtio-win" drive
 > 
 > ![image](https://github.com/user-attachments/assets/06082c5c-f001-4fa5-ad2d-16632ad95eda)
+> 
+> 3. Find the Windows Installer Executable: 
+> 
+> 
 
 
 ### Step
