@@ -26,11 +26,12 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > ![image](https://github.com/user-attachments/assets/d9024012-a609-4528-b113-dd21e028ae50)
 
 
-### Step
-> 1. Ordered
-> 2. List
-> 3. Of
-> 4. Steps
+### Step 4: Disks Section Setup
+> 1. Change Storage to "SYN-CR-MAIN"
+> 2. Make sure Bus/Device is SCSI and set to 1. 
+> 3. Leave everything default
+> 
+> 
 
 ### Step
 > 1. Ordered
