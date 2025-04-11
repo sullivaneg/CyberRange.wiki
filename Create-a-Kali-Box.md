@@ -18,7 +18,8 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > 3. Select "kali-linux-2024.3" from the "ISO image" drop down box.
 > 4. Under Guest OS: Set type to "Linux" and version to "6.x - 2.6 Kernel"
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/99893d03-aaf7-4eaa-ad26-98dec03e84d1)
+
 
 ### Step
 > 1. Ordered
