@@ -31,21 +31,20 @@ In this section of the lab we will be creating and setting the specifications of
 > 1. Set storage to SYN-CR-MAIN
 > 2. Disk Size: 50 GiB
 > 3. Ensure Bus Device is SCSI and set count to 1
-    
-![image](https://github.com/user-attachments/assets/cf08024b-0dbb-40be-b42d-17ca6c69b82b)
+>
+> ![image](https://github.com/user-attachments/assets/cf08024b-0dbb-40be-b42d-17ca6c69b82b)
 
 ### Step 6: CPU Section Setup
 > 1. We want to make sure we have an appropriate amount of sockets and cores. We are going to change the number of sockets to 2.
 > 2. Everything else can stay as defaults.    
-    
-![image](https://github.com/user-attachments/assets/58e00ea2-8be4-402a-b911-8c945f4fed26)
+> 
+> ![image](https://github.com/user-attachments/assets/58e00ea2-8be4-402a-b911-8c945f4fed26)
 
 ### Step 7: Memory Section Setup
 > 1. Under this section we are allocating the memory for the CPUs and RAM. This is going to be a Windows AD Box so it should have 4-8 GB of memory.
 > 2. I'm setting it to 4672 MiB.   
- 
-   
-![image](https://github.com/user-attachments/assets/2ec12dc3-99d6-4d06-a6a9-e40b770645f8)
+> 
+> ![image](https://github.com/user-attachments/assets/2ec12dc3-99d6-4d06-a6a9-e40b770645f8)
 
 ### Step 8: Network Section Setup
 > 1. Set bridge to vmbr4 because that is the intern space.
