@@ -49,11 +49,11 @@ In this section of the lab we will be creating and setting the specifications of
 ### Step 8: Network Section Setup
 > 1. Set bridge to vmbr4 because that is the intern space.
 > 2. Set Model to Intel E1000.    
-    
-![image](https://github.com/user-attachments/assets/87122c14-b38a-4c21-b2f0-89689353e1d5)
+>     
+> ![image](https://github.com/user-attachments/assets/87122c14-b38a-4c21-b2f0-89689353e1d5)
 
 ### Step 9: Confirm Settings
-![image](https://github.com/user-attachments/assets/bd63d6a3-a7e3-4548-8cc9-abf319088803)
+> ![image](https://github.com/user-attachments/assets/bd63d6a3-a7e3-4548-8cc9-abf319088803)
 
 ### Step 10: Normal Windows Installation
 > 1. Select Country, Time, etc. 
@@ -65,11 +65,14 @@ In this section of the lab we will be creating and setting the specifications of
 > 1. On the page titled "Where do you want to install Windows" select "Load driver"
 > 2. Click Browse in the dialog box
 > 3. Drop down the CD Drive (D:).   
-![image](https://github.com/user-attachments/assets/a33c46d1-0d38-4a8f-97ee-de30ef7cc3e8)
+> 
+> ![image](https://github.com/user-attachments/assets/a33c46d1-0d38-4a8f-97ee-de30ef7cc3e8)
 > 4. Drop down vioscsi and drop down 2k19    
-![image](https://github.com/user-attachments/assets/3e6ab737-1efc-43a3-97eb-faab128c00a3)
+> 
+> ![image](https://github.com/user-attachments/assets/3e6ab737-1efc-43a3-97eb-faab128c00a3)
 > 5. Select amd64 and click next    
-![image](https://github.com/user-attachments/assets/acd15cf7-9e28-4ce0-9ffe-fa4892148fc1)
+> 
+> ![image](https://github.com/user-attachments/assets/acd15cf7-9e28-4ce0-9ffe-fa4892148fc1)
 
 
 ***
