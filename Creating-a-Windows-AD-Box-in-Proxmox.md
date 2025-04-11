@@ -30,6 +30,7 @@ In this section of the lab we will be creating and setting the specifications of
 ### Step 5: Disks Section Setup
 > 1. Set storage to SYN-CR-MAIN
 > 2. Disk Size: 50 GiB
+> 3. Ensure Bus Device is SCSI and set count to 1
     
 ![image](https://github.com/user-attachments/assets/cf08024b-0dbb-40be-b42d-17ca6c69b82b)
 
