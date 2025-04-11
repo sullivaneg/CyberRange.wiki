@@ -34,11 +34,19 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > ![image](https://github.com/user-attachments/assets/1e000f5f-b265-4c3a-a8f9-df782d0805ec)
 
 
+### Step 5: CPU Section Setup
+> 1. Leave section defaults
+> 
+> 
+
+### Step 6: Memory Section Setup
+> 1. Leave section defaults
+> 
+> 
+
 ### Step
-> 1. Ordered
-> 2. List
-> 3. Of
-> 4. Steps
+> 1.
+
 
 
 ***
