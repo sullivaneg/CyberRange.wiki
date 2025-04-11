@@ -60,6 +60,7 @@ In this section of the lab we will be creating and setting the specifications of
 > 1. Select Country, Time, etc. 
 > 2. Click "Install Now" to begin Installation.     
     
+![image](https://github.com/user-attachments/assets/cd98781a-9406-423d-806b-ba8ddb328f69)
 
 ***
 ## Main Idea #2
