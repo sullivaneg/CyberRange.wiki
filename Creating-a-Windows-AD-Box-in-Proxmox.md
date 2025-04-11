@@ -97,6 +97,16 @@ We have now finished the general installation process and the VM is powered up, 
 > 5. Begin and Finish Installation
 
 ***
+## Configuring IP and testing connectivity
+Our VM is started and virtIO is installed. Now we want to configure our network settings so we can have connectivity.
+### Step 1: Editing IPv4 Properties
+> 1. Navigate to the Network and Sharing Center
+> 2. Under connections click "ethernet"
+> 3. Click "Properties"
+> 4. Double click on "Internet Protocol Version 4 (TCP/IPv4)"
+> 5. Input your IP and your default gateway
+> 
+> 
 
 # Conclusion
 In this lab I learned how to create a Windows VM in Proxmox. It was fairly straightforward given that most of the bridges and ISOs were already uploaded or created. This lab is important not only to my work as an intern but for the rest of my education given that after two years of working with VMWare, the school is making the switch to Proxmox. This lab will come in handy for future labs. 
