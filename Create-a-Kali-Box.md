@@ -81,11 +81,13 @@ In This section we will be setting up and configuring the Kali Box. Navigate to 
 > 3. I used the recommended scheme: All files in one partition
 > 4. Confirm and finish
 
-### Step 4: Testing Network Connectivity
+## Testing Network Connectivity
+### Step 1: Testing In Network Connectivity
 > 1. In the terminal, ping -n 1 the default gateway to check network connectivity
 > 
 > 
-> 2. In the terminal, ping -n 1 google.com to check out of network connectivity (I set my default DNS to start with at 8.8.8.8 so I should be able to ping by name)
+### Step 2: Testing out-of-network Connectivity
+> 1. In the terminal, ping -n 1 google.com to check out of network connectivity (I set my default DNS to start with at 8.8.8.8 so I should be able to ping by name)
 > 
 > 
 
