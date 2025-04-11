@@ -31,7 +31,8 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > 2. Make sure Bus/Device is SCSI and set to 1. 
 > 3. Leave everything default
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/1e000f5f-b265-4c3a-a8f9-df782d0805ec)
+
 
 ### Step
 > 1. Ordered
