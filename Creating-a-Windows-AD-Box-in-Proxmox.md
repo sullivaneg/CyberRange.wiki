@@ -91,7 +91,10 @@ We have now finished the general installation process and the VM is powered up, 
 > 
 > 3. Find the Windows Installer Executable: 
 > 
+> ![image](https://github.com/user-attachments/assets/4cfbf4e6-5c39-40a6-a022-65e1e6aca5ab)
+>
 > 
+
 
 
 ### Step
