@@ -95,7 +95,7 @@ We have now finished the general installation process and the VM is powered up, 
 >
 > 4. Go through the setup process and specify "vioscsi" wherever it asks. 
 >
-> ![image](https://github.com/user-attachments/assets/11e14cdf-75da-430e-9c03-e5fbb4d062f7)
+> ![image](https://github.com/user-attachments/assets/ce6c013f-4771-4e3e-9167-32bf3d959afe)
 > 
 > 5. Begin and Finish Installation
 
