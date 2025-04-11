@@ -59,8 +59,13 @@ In this section of the lab we will be creating and setting the specifications of
 ### Step 10: Normal Windows Installation
 > 1. Select Country, Time, etc. 
 > 2. Click "Install Now" to begin Installation.     
-    
-![image](https://github.com/user-attachments/assets/cd98781a-9406-423d-806b-ba8ddb328f69)
+> 3. I selected Windows Server 2019 Standard Evaluation (Desktop Experience) as my operating system. 
+> 4. Select Custom as the install type. 
+
+### Step 11: Load Drivers
+> 1. On the page titled "Where do you want to install Windows" select "Load driver"
+> 2. Click Browse in the dialog box
+> 3. Drop down the CD Drive (D:).   
 
 ***
 ## Main Idea #2
