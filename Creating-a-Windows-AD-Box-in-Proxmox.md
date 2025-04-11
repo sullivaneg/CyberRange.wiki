@@ -31,6 +31,7 @@ In this section of the lab we will be creating and setting the specifications of
 > 1. Set storage to SYN-CR-MAIN
 > 2. Disk Size: 50 GiB
     
+![image](https://github.com/user-attachments/assets/f16b0d83-ddaa-4ea6-ba97-5b223c6b6690)
 
 ### Step
 ### Step
