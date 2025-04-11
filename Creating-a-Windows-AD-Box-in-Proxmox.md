@@ -106,7 +106,8 @@ Our VM is started and virtIO is installed. Now we want to configure our network 
 > 4. Double click on "Internet Protocol Version 4 (TCP/IPv4)"
 > 5. Input your IP and your default gateway
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/06d38690-337e-40a5-8954-f32d89ca153d)
+
 
 # Conclusion
 In this lab I learned how to create a Windows VM in Proxmox. It was fairly straightforward given that most of the bridges and ISOs were already uploaded or created. This lab is important not only to my work as an intern but for the rest of my education given that after two years of working with VMWare, the school is making the switch to Proxmox. This lab will come in handy for future labs. 
