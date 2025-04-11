@@ -75,6 +75,8 @@ In this section of the lab we will be creating and setting the specifications of
 > 5. Select amd64 and click next    
 > 
 > ![image](https://github.com/user-attachments/assets/acd15cf7-9e28-4ce0-9ffe-fa4892148fc1)
+>
+> 6. Allocate Space and click next
 
 
 ***
