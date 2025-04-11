@@ -47,7 +47,10 @@ In this section of the lab we will be creating and setting the specifications of
 ![image](https://github.com/user-attachments/assets/2ec12dc3-99d6-4d06-a6a9-e40b770645f8)
 
 ### Step 8: Network Section Setup
-> 1. 
+> 1. Set bridge to vmbr4 because that is the intern space.
+> 2. Set Model to Intel E1000.    
+    
+
 ### Step
 ### Step
 
