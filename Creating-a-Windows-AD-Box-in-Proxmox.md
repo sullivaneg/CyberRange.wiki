@@ -99,22 +99,7 @@ We have now finished the general installation process and the VM is powered up, 
 > 
 > 5. Begin and Finish Installation
 
-
-
-
-### Step
-### Step
-### Step
-### Step
-### Step
-### Step
-### Step
-
-***
-# Troubleshooting
-Problems I've had, how I fixed them, how to avoid them, etc.
-
 ***
 
 # Conclusion
-What I learned
+In this lab I learned how to create a Windows VM in Proxmox. It was fairly straightforward given that most of the bridges and ISOs were already uploaded or created. This lab is important not only to my work as an intern but for the rest of my education given that after two years of working with VMWare, the school is making the switch to Proxmox. This lab will come in handy for future labs. 
