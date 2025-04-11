@@ -7,7 +7,7 @@ In this section of the lab we will be creating and setting the specifications of
 
 ### Step 1: General Section setup
 > 1. Click on the "Create New Virtual Machine" button. 
-> 2. Set VM name: "ad-emma". 
+> 2. Set VM name: "Sullivan-WindowsAD". 
 > 3. Set VM-ID.      
   
 ![image](https://github.com/user-attachments/assets/ea6aa5a4-cda5-4764-995e-315ee48e6ecf)
@@ -39,7 +39,11 @@ In this section of the lab we will be creating and setting the specifications of
     
 ![image](https://github.com/user-attachments/assets/58e00ea2-8be4-402a-b911-8c945f4fed26)
 
-### Step
+### Step 7: Memory Section Setup
+> 1. Under this section we are allocating the memory for the CPUs and RAM. This is going to be a Windows AD Box so it should have 4-8 GB of memory.
+> 2. I'm setting it to 4512 MiB.   
+    
+
 ### Step
 ### Step
 ### Step
