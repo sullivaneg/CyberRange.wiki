@@ -12,8 +12,6 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > 
 > ![image](https://github.com/user-attachments/assets/5567079e-c917-462b-a1a2-5939dffa27b6)
 
-
-
 ### Step
 > 1. Ordered
 > 2. List
