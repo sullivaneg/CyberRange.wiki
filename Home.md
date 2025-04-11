@@ -5,4 +5,5 @@ This is the wiki for my internship at the Leahy Center on the CyberRange Team. T
 ## Proxmox Tasks
 > * VPN Setup
 > * [Create a Windows AD](https://github.com/sullivaneg/CyberRange/wiki/Creating-a-Windows-AD-Box-in-Proxmox)
+> * [[Create a Kali Box]]
 
