@@ -9,6 +9,9 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > 2. Set VMID to 606
 > 3. Change VM name to InternKali-Emma
 > 4. Change Resource Pool to "interns"
+> 
+> ![image](https://github.com/user-attachments/assets/5567079e-c917-462b-a1a2-5939dffa27b6)
+
 
 
 ### Step
