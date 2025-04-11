@@ -12,11 +12,13 @@ In this section of the lab we will be using Proxmox to create the Kali VM.
 > 
 > ![image](https://github.com/user-attachments/assets/5567079e-c917-462b-a1a2-5939dffa27b6)
 
-### Step
-> 1. Ordered
-> 2. List
-> 3. Of
-> 4. Steps
+### Step 2: OS Section setup
+> 1. Select "Use CD/DVD disc image file (iso)"
+> 2. Set storage to "local"
+> 3. Select "kali-linux-2024.3" from the "ISO image" drop down box.
+> 4. Under Guest OS: Set type to "Linux" and version to "6.x - 2.6 Kernel"
+> 
+> 
 
 ### Step
 > 1. Ordered
