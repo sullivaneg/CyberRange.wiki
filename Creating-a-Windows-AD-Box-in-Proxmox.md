@@ -41,11 +41,12 @@ In this section of the lab we will be creating and setting the specifications of
 
 ### Step 7: Memory Section Setup
 > 1. Under this section we are allocating the memory for the CPUs and RAM. This is going to be a Windows AD Box so it should have 4-8 GB of memory.
-> 2. I'm setting it to 4512 MiB.   
+> 2. I'm setting it to 4672 MiB.   
     
-![image](https://github.com/user-attachments/assets/4c5d96d5-3760-4791-9064-c2f46fc23265)
 
-### Step
+
+### Step 8: Network Section Setup
+> 1. 
 ### Step
 ### Step
 
