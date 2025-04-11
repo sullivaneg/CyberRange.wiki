@@ -33,7 +33,10 @@ In this section of the lab we will be creating and setting the specifications of
     
 ![image](https://github.com/user-attachments/assets/f16b0d83-ddaa-4ea6-ba97-5b223c6b6690)
 
-### Step
+### Step 6: CPU Section Setup
+> 1. We want to make sure we have an appropriate amount of sockets and cores. We are going to change the number of sockets to 2.
+> 2. Everything else can stay as defaults.    
+
 ### Step
 ### Step
 ### Step
