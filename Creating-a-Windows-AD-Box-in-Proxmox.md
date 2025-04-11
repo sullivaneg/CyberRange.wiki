@@ -36,6 +36,8 @@ In this section of the lab we will be creating and setting the specifications of
 ### Step 6: CPU Section Setup
 > 1. We want to make sure we have an appropriate amount of sockets and cores. We are going to change the number of sockets to 2.
 > 2. Everything else can stay as defaults.    
+    
+![image](https://github.com/user-attachments/assets/58e00ea2-8be4-402a-b911-8c945f4fed26)
 
 ### Step
 ### Step
