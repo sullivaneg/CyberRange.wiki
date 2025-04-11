@@ -80,9 +80,14 @@ In this section of the lab we will be creating and setting the specifications of
 
 
 ***
-## Main Idea #2
-Overview of this step
-### Section 1/Task 1/Deliverable 1
+## VirtIO Driver Setup
+We have now finished the general installation process and the VM is powered up, Windows is installed, and an Administrator password is set. Now we have to install the VirtIO driver directly onto the VM.
+
+### Step
+### Step
+### Step
+### Step
+### Step
 
 ***
 # Troubleshooting
