@@ -22,46 +22,46 @@ In this section of the lab we will be creating and setting the specifications of
 > ![image](https://github.com/user-attachments/assets/3f067319-540a-4850-a6f2-260f94071688)
 
 
-### Step 4: System Section Setup
+### Step 3: System Section Setup
 > 1. Leave everything as default but make sure the SCSI controller is "VirtIO SCSI single".
 >
 > ![image](https://github.com/user-attachments/assets/a3aaf8ef-ba7a-4104-8a95-18431720dcf8)
 
-### Step 5: Disks Section Setup
+### Step 4: Disks Section Setup
 > 1. Set storage to SYN-CR-MAIN
 > 2. Disk Size: 50 GiB
 > 3. Ensure Bus Device is SCSI and set count to 1
 >
 > ![image](https://github.com/user-attachments/assets/cf08024b-0dbb-40be-b42d-17ca6c69b82b)
 
-### Step 6: CPU Section Setup
+### Step 5: CPU Section Setup
 > 1. We want to make sure we have an appropriate amount of sockets and cores. We are going to change the number of sockets to 2.
 > 2. Everything else can stay as defaults.    
 > 
 > ![image](https://github.com/user-attachments/assets/58e00ea2-8be4-402a-b911-8c945f4fed26)
 
-### Step 7: Memory Section Setup
+### Step 6: Memory Section Setup
 > 1. Under this section we are allocating the memory for the CPUs and RAM. This is going to be a Windows AD Box so it should have 4-8 GB of memory.
 > 2. I'm setting it to 4672 MiB.   
 > 
 > ![image](https://github.com/user-attachments/assets/2ec12dc3-99d6-4d06-a6a9-e40b770645f8)
 
-### Step 8: Network Section Setup
+### Step 7: Network Section Setup
 > 1. Set bridge to vmbr4 because that is the intern space.
 > 2. Set Model to Intel E1000.    
 >     
 > ![image](https://github.com/user-attachments/assets/87122c14-b38a-4c21-b2f0-89689353e1d5)
 
-### Step 9: Confirm Settings
+### Step 8: Confirm Settings
 > ![image](https://github.com/user-attachments/assets/bd63d6a3-a7e3-4548-8cc9-abf319088803)
 
-### Step 10: Normal Windows Installation
+### Step 9: Normal Windows Installation
 > 1. Select Country, Time, etc. 
 > 2. Click "Install Now" to begin Installation.     
 > 3. I selected Windows Server 2019 Standard Evaluation (Desktop Experience) as my operating system. 
 > 4. Select Custom as the install type. 
 
-### Step 11: Load Drivers
+### Step 10: Load Drivers
 > 1. On the page titled "Where do you want to install Windows" select "Load driver"
 > 2. Click Browse in the dialog box
 > 3. Drop down the CD Drive (D:).   
@@ -83,6 +83,10 @@ In this section of the lab we will be creating and setting the specifications of
 ## VirtIO Driver Setup
 We have now finished the general installation process and the VM is powered up, Windows is installed, and an Administrator password is set. Now we have to install the VirtIO driver directly onto the VM.
 
+### Step 1: 
+
+### Step
+### Step
 ### Step
 ### Step
 ### Step
