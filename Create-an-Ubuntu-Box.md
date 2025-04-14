@@ -65,12 +65,14 @@ Refer to [[Create a Kali Box in Proxmox]].
 ### Step 1: Testing in-network connectivity
 > 1. In the terminal ping -c 1 the default gateway.    
 >     
->
->
-> 2. In the terminal ping -c 1 my Kali Box IP.          
+>![image](https://github.com/user-attachments/assets/a7d1d5ad-20fa-490f-9138-3ecaf578973a)    
+>    
+> 2. For fun I'm going to edit /etc/hosts and add my Kali IP
+> 3. In the terminal ping -c 1 Kali1-Sullivan          
 >        
-> 
->
+> ![image](https://github.com/user-attachments/assets/2260169c-e95e-4033-b087-96f23146eec7)
+>    
+> My Ubuntu Box can ping the default gateway and my Kali Box.
 
 ### Step 2: Testing Out-of-network connectivity
 
