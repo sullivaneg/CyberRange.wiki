@@ -59,4 +59,19 @@ Refer to [[Create a Kali Box in Proxmox]].
 > ![image](https://github.com/user-attachments/assets/d08c55ce-4369-4468-9ac4-4bae2a0be944)    
 >    
 
+***
+
+# Testing Connectivity
+### Step 1: Testing in-network connectivity
+> 1. In the terminal ping -c 1 the default gateway.    
+>     
+>
+>
+> 2. In the terminal ping -c 1 my Kali Box IP.          
+>        
+> 
+>
+
+### Step 2: Testing Out-of-network connectivity
+
 
