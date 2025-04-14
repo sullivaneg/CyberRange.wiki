@@ -44,5 +44,7 @@ Refer to [[Create a Kali Box in Proxmox]].
 > 11. Select Timezone
 > 12. Review and Confirm Choices.     
 >     
-> 
+> ![image](https://github.com/user-attachments/assets/4edda43a-751d-470f-b968-74e6da1d806e)    
+>
+
 
