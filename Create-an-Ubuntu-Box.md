@@ -1,5 +1,23 @@
 # Introduction
-This lab is the same steps as the "[[Create a Kali Box in Proxmox]]" lab but we are using an Ubuntu ISO instead. I'm creating this tech journal page for anything different in the process. 
+This lab is the same steps as the "[[Create a Kali Box in Proxmox]]" lab but we are using an Ubuntu ISO instead. I'm creating this tech journal page for anything different in the process. I'm going to block out any information specifically about CyberRange's Proxmox environment
 
 ***
 # Uploading an ISO to Proxmox
+In the previous labs the ISOs had already been uploaded. So I want to document these steps for further use. 
+### Step 1: Download the ISO
+> 1. I downloaded this ISO from the google drive folder. 
+
+### Step 2: Find the local storage for the node
+> 1. Navigate over to the node and drop down the menu to find local storage    
+>     
+> ![image](https://github.com/user-attachments/assets/4abd3011-68a8-44f6-a78e-077f1e02460b)     
+>    
+
+### Step 3: Upload
+> 1. Click the upload button
+> 2. Select the file       
+>      
+> ![image](https://github.com/user-attachments/assets/9d735dce-c7aa-4f38-8d38-7bbcd9a67d64)     
+>     
+> 3. Click upload and wait for it to upload
+
