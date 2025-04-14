@@ -56,5 +56,7 @@ Refer to [[Create a Kali Box in Proxmox]].
 > * * I added 8.8.8.8 as a dns just to start with. 
 > * * * Add
 >    
-> 
+> ![image](https://github.com/user-attachments/assets/d08c55ce-4369-4468-9ac4-4bae2a0be944)    
+>    
+
 
