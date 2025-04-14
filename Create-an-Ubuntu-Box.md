@@ -21,3 +21,28 @@ In the previous labs the ISOs had already been uploaded. So I want to document t
 >     
 > 3. Click upload and wait for it to upload
 
+***
+
+# VM Creation
+Refer to [[Create a Kali Box in Proxmox]].
+
+***
+
+# Box Setup
+### Step 1: Configure Options
+> My box booted up into a GUI setup
+> 1. Choose English as the language
+> 2. Enable accessibility options if needed
+> 3. Select a keyboard layout, we are using English (US)
+> 4. Don't connect to the internet yet
+> 5. Install Ubuntu
+> 6. Interactive Installation
+> 7. Default selection of applications
+> 8. Install recommended proprietary software
+> 9. Erase disk and Install ubuntu
+> 10. Create account
+> 11. Select Timezone
+> 12. Review and Confirm Choices.     
+>     
+> 
+
