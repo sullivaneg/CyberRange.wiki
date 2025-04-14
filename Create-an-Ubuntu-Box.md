@@ -45,6 +45,16 @@ Refer to [[Create a Kali Box in Proxmox]].
 > 12. Review and Confirm Choices.     
 >     
 > ![image](https://github.com/user-attachments/assets/4edda43a-751d-470f-b968-74e6da1d806e)    
->
+> 
 
+### Step 2: Configure the Network
+> 1. Navigate to settings
+> 2. Network -> Wired -> click the ``` + ``` button    
+> 3. Navigate to IPv4
+> * * Change IPv4 Method to Manual
+> * * Add an IP address, netmask and gateway
+> * * I added 8.8.8.8 as a dns just to start with. 
+> * * * Add
+>    
+> 
 
