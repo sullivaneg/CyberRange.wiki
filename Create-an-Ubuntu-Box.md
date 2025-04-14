@@ -1,5 +1,8 @@
 # Introduction
-This lab is the same steps as the "[[Create a Kali Box in Proxmox]]" lab but we are using an Ubuntu ISO instead. I'm creating this tech journal page for anything different in the process. I'm going to block out any information specifically about CyberRange's Proxmox environment
+This lab is the same steps as the "[[Create a Kali Box in Proxmox]]" lab but we are using an Ubuntu ISO instead. I'm creating this tech journal page for anything different in the process. I'm going to block out any information specifically about CyberRange's Proxmox environment.
+
+
+Note: In my lower section my computer name is Ubuntu1-Kali. That was a mistake I'm going to change my computer name to Ubuntu1-Sullivan.
 
 ***
 # Uploading an ISO to Proxmox
@@ -75,5 +78,9 @@ Refer to [[Create a Kali Box in Proxmox]].
 > My Ubuntu Box can ping the default gateway and my Kali Box.
 
 ### Step 2: Testing Out-of-network connectivity
+> 1. ```ping -c 1 google.com```    
+>     
+> ![image](https://github.com/user-attachments/assets/af97954e-4e45-4886-90f7-90b342f2546c)    
+>    
 
 
