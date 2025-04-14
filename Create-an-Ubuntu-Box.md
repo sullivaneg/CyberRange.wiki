@@ -83,4 +83,6 @@ Refer to [[Create a Kali Box in Proxmox]].
 > ![image](https://github.com/user-attachments/assets/af97954e-4e45-4886-90f7-90b342f2546c)    
 >    
 
+# Changing Computer Name in Ubuntu
+> Settings -> System -> Device Name
 
