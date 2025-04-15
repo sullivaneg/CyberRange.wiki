@@ -1,5 +1,5 @@
 # Introduction
-The goal of this lab is to attach linux to AD. I don't know much more about the specifics so my own plan for this lab is to domain join my Kali and Ubuntu boxes. This GitHub will serve as my documentation for my process.
+The goal of this lab is to attach linux to AD. I don't know much more about the specifics so my own plan for this lab is to promote my AD Box to a domain controller, create a domain and domain join my Ubuntu box. This GitHub will serve as my documentation for my process.
 
 ***
 
@@ -28,6 +28,23 @@ The goal of this lab is to attach linux to AD. I don't know much more about the 
 > 
 
 ### Step 2: Promote Sullivan-WindowsAD to Domain Controller
-> 1. 
+> 1. In Server Manager there should be a notification that you need to configure AD DS. Click the blue text promote this server to a domain controller.    
+>    
+> ![image](https://github.com/user-attachments/assets/884718d5-e1e0-4b9b-9580-53527349d374)    
+>    
+> 2. Add a new forest     
+>    
+> ![image](https://github.com/user-attachments/assets/961850b9-4bdb-4df6-a82b-c3edfe9d8540)    
+>    
+> 3. Set up a DSRM password in case of emergency. 
+> 4. Don't create a DNS delegation. Ignore the alert, you are not integrating with existing DNS infrastructure.
+> 5. "Additional Options" page -> next
+> 6. Use defaults for the AD DS database, log files, and SYSVOL locations.
+> 7. Verify your selections and click next
+> 8. Wait through the prerequisite check and install
+![image](https://github.com/user-attachments/assets/68128146-eece-4675-9855-c6c6bd05b11e)
+
+
+
 
 
