@@ -75,19 +75,41 @@ The goal of this lab is to attach linux to AD. I don't know much more about the 
 > 2. ```apt update```
 > 3. ```apt install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit```
 
-### Step 2: Change Hostname and Add DNS 
-> 1. 
-> 2. Go to settings -> Network -> Click the tool icon to edit -> IPv4 -> Change DNS to AD box
-> 3. ```ping -c 1 <AD BOX IP>``` to check connectivity     
+### Step 2: Add DNS 
+> 1. ```nmcli connection show``` To find the connection name
+> 2. ```nmcli con mod "Profile 1" ipv4.dns "172.16.8.28"
+> 3. ```nmcli con mod "Profile 1" ipv4.dns-search "emma.local"
+> 4. ```nmcli con up "Profile 1"
+> 5. ```ping -c 1 <AD BOX IP>``` to check connectivity     
 >    
 > ![image](https://github.com/user-attachments/assets/74ab0624-19cd-4cba-b68e-a9c8bdbe255a)    
 >   
+> 4. ```ping -c 1 Sullivan-WindowsAD``` to check if hostnames can resolve.    
+>     
+> ![image](https://github.com/user-attachments/assets/2a8058f6-0585-4d41-aa4f-338ffacb2283)   
+>    
 
 ### Step 3: Realm join
-> 1. 
-> 2. ```realm join --user=emma.sullivan-adm@emma.local EMMA.LOCAL```
+> 1. sudo realm discover emma.local    
+>     
+> ![image](https://github.com/user-attachments/assets/bee1104b-7bbf-479e-9b80-cba035f739f5)     
+>    
+> 2. Check if required packages are installed ```sudo apt install sssd-tools sssd libnss-sss libpam-sss adcli samba-common-bin```
+> 3. ```realm join --user=emma.sullivan-adm@EMMA.LOCAL EMMA.LOCAL```
+> 4. ```realm list```  should verify that we are in the domain.        
+>      
+> ![image](https://github.com/user-attachments/assets/4a00b299-7ad4-430f-81c2-3925227fe1f5)    
+>    
 
-### Step 2: 
+***
+# Verifying that InternUbuntu-Emma is in the domain
+### Check Active Directory Users and computers
+> 1. Search bar -> Active Directory Users and Computers
+> 2. Computers Organizational Unit     
+>     
+> ![image](https://github.com/user-attachments/assets/c4a6cf16-c8d8-438c-9473-9ac55427f3a4)     
+> 
+
 
 
 
