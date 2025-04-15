@@ -58,7 +58,7 @@ The goal of this lab is to attach linux to AD. I don't know much more about the 
 >    
 > ![image](https://github.com/user-attachments/assets/d33e4283-53b6-4f7a-b7b8-546bd403c889)    
 >    
-> * * Note: AD is a database of objects. Users and computers are considered objects and are sorted into Organizational Units (folders)
+> * Note: AD is a database of objects. Users and computers are considered objects and are sorted into Organizational Units (folders)
 > 6. This is our admin account so we are going to add it to the "Domain Admins" group. Double click on the newly created user.
 > 7. Go to the page labeled "Member Of" and click add. In the dialog box that pops up type "Domain Admins" -> Check Names -> OK. Apply changes.    
 >     
@@ -67,6 +67,27 @@ The goal of this lab is to attach linux to AD. I don't know much more about the 
 > 8. To create a non-admin user follow the same steps but don't add them to the Domain Admins group.
 > 9. Log out and sign back in as the named admin.
 
+***
+
+# Domain Joining InternUbuntu-Emma (VM Name) / Ubuntu1-Sullivan (Computer Name)
+### Step 1: Install realmd
+> 1. ```sudo -i```
+> 2. ```apt update```
+> 3. ```apt install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit```
+
+### Step 2: Change Hostname and Add DNS 
+> 1. 
+> 2. Go to settings -> Network -> Click the tool icon to edit -> IPv4 -> Change DNS to AD box
+> 3. ```ping -c 1 <AD BOX IP>``` to check connectivity     
+>    
+> ![image](https://github.com/user-attachments/assets/74ab0624-19cd-4cba-b68e-a9c8bdbe255a)    
+>   
+
+### Step 3: Realm join
+> 1. 
+> 2. ```realm join --user=emma.sullivan-adm@emma.local EMMA.LOCAL```
+
+### Step 2: 
 
 
 
