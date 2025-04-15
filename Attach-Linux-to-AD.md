@@ -42,7 +42,33 @@ The goal of this lab is to attach linux to AD. I don't know much more about the 
 > 6. Use defaults for the AD DS database, log files, and SYSVOL locations.
 > 7. Verify your selections and click next
 > 8. Wait through the prerequisite check and install
-![image](https://github.com/user-attachments/assets/68128146-eece-4675-9855-c6c6bd05b11e)
+> 9. Restart your server
+> 
+
+### Step 3: Creating a named admin and user account.
+> This is not a requirement, it's just best practice to access from a named administrator account instead of the Administrator account.
+> 1. Sign in as the **Domain** Administrator (Administrator@emma.local)
+> 2. Go to Active Directory Users and Computers      
+> 3. Navigate to emma.local and to the Users Organizational Unit    
+>    
+> ![image](https://github.com/user-attachments/assets/8289346c-5fa9-47c5-9e90-d63dfd2db823)    
+>     
+> 4. Right-Click -> New -> User
+> 5. Input user information -> next -> set a password   
+>    
+> ![image](https://github.com/user-attachments/assets/d33e4283-53b6-4f7a-b7b8-546bd403c889)    
+>    
+> * * Note: AD is a database of objects. Users and computers are considered objects and are sorted into Organizational Units (folders)
+> 6. This is our admin account so we are going to add it to the "Domain Admins" group. Double click on the newly created user.
+> 7. Go to the page labeled "Member Of" and click add. In the dialog box that pops up type "Domain Admins" -> Check Names -> OK. Apply changes.    
+>     
+> ![image](https://github.com/user-attachments/assets/602731a3-a569-4be1-ba22-8979271b4920)      
+>    
+> 8. To create a non-admin user follow the same steps but don't add them to the Domain Admins group.
+> 9. Log out and sign back in as the named admin.
+
+
+
 
 
 
