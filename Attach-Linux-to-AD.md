@@ -77,9 +77,9 @@ The goal of this lab is to attach linux to AD. I don't know much more about the 
 
 ### Step 2: Add DNS 
 > 1. ```nmcli connection show``` To find the connection name
-> 2. ```nmcli con mod "Profile 1" ipv4.dns "172.16.8.28"
-> 3. ```nmcli con mod "Profile 1" ipv4.dns-search "emma.local"
-> 4. ```nmcli con up "Profile 1"
+> 2. ```nmcli con mod "Profile 1" ipv4.dns "172.16.8.28"```
+> 3. ```nmcli con mod "Profile 1" ipv4.dns-search "emma.local"```
+> 4. ```nmcli con up "Profile 1"```
 > 5. ```ping -c 1 <AD BOX IP>``` to check connectivity     
 >    
 > ![image](https://github.com/user-attachments/assets/74ab0624-19cd-4cba-b68e-a9c8bdbe255a)    
